@@ -1,0 +1,6 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "MicroMod")(type "KiCad")(uri "${KIPRJMOD}/libraries/Footprints/MicroMod.pretty")(options "")(descr ""))
+  (lib (name "Espressif")(type "KiCad")(uri "${KIPRJMOD}/espressif-libraries/footprints/Espressif.pretty")(options "")(descr ""))
+  (lib (name "Espressif_Alt")(type "KiCad")(uri "${KIPRJMOD}/libraries/Footprints/Espressif_Alt.pretty")(options "")(descr ""))
+)

@@ -1,0 +1,5 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "MicroMod")(type "KiCad")(uri "${KIPRJMOD}/libraries/Symbols/MicroMod.kicad_sym")(options "")(descr ""))
+  (lib (name "Espressif")(type "KiCad")(uri "${KIPRJMOD}/espressif-libraries/symbols/Espressif.kicad_sym")(options "")(descr ""))
+)
