@@ -1,6 +1,6 @@
 [submodule "libraries"]
 	path = libraries
-	url = https://github.com/chusovich/KiCad-Libraries.git
+	url = git@github.com:chusovich/KiCad-Libraries.git
 [submodule "espressif-libraries"]
 	path = espressif-libraries
 	url = https://github.com/espressif/kicad-libraries.git
