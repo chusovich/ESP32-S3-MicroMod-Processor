@@ -2,4 +2,6 @@
   (version 7)
   (lib (name "MicroMod")(type "KiCad")(uri "${KIPRJMOD}/libraries/Symbols/MicroMod.kicad_sym")(options "")(descr ""))
   (lib (name "Espressif")(type "KiCad")(uri "${KIPRJMOD}/espressif-libraries/symbols/Espressif.kicad_sym")(options "")(descr ""))
+  (lib (name "JohansonTechnologyInc")(type "KiCad")(uri "${KIPRJMOD}/libraries/Symbols/2450AT18A0100001E.kicad_sym")(options "")(descr ""))
+  (lib (name "ECS Inc")(type "KiCad")(uri "${KIPRJMOD}/libraries/Symbols/ECS-400-10-37B2-CKY-TR.kicad_sym")(options "")(descr ""))
 )
